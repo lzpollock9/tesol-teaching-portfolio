@@ -169,3 +169,22 @@ tbody tr:nth-child(even) { background: var(--pale); }
   .resume-gallery { grid-template-columns: 1fr; }
   .resume-gallery img { height: auto; max-height: 20rem; }
 }
+
+/* Syllabus and lesson page learning graphics */
+.syllabus-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(10rem, 15rem); gap: 2rem; align-items: center; }
+.syllabus-hero .page-intro { margin-bottom: 1.5rem; }
+.syllabus-graphic { margin: 0; }
+.syllabus-graphic img { display: block; width: 100%; height: auto; }
+.lesson-anchor-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+.lesson-anchor-nav .button-link { min-height: 40px; padding: 0.45rem 0.75rem; }
+.lesson-list > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(10rem, 15rem); gap: 0 1.75rem; align-items: start; }
+.lesson-copy { grid-column: 1; min-width: 0; }
+.lesson-graphic { grid-column: 2; grid-row: 1; margin: 0.5rem 0 1rem; padding: 0.5rem; border: 1px solid var(--line); background: var(--pale); }
+.lesson-graphic img { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) {
+  .syllabus-hero { grid-template-columns: 1fr; gap: 0.5rem; }
+  .syllabus-graphic { width: min(100%, 15rem); justify-self: center; }
+  .lesson-list > li { grid-template-columns: 1fr; }
+  .lesson-graphic { grid-column: 1; grid-row: 1; width: min(100%, 15rem); justify-self: center; }
+  .lesson-copy { grid-column: 1; grid-row: 2; }
+}
