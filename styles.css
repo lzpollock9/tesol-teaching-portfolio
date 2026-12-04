@@ -374,3 +374,12 @@ tbody tr:nth-child(even) { background: var(--pale); }
  .lesson-slide-embed { height:65vh; min-height:24rem; }
  .philosophy-detail-page { width:min(calc(100% - 2rem),78rem); }
 }
+
+/* Give the sample reading course image the same generous title-side space. */
+.syllabus-hero { grid-template-columns:minmax(0,1fr) minmax(15rem,21rem); gap:1rem; }
+.syllabus-hero .syllabus-graphic { width:100%; }
+.syllabus-hero .syllabus-graphic img { display:block; width:100%; height:auto; }
+@media (max-width:720px) {
+ .syllabus-hero { grid-template-columns:1fr; gap:.5rem; }
+ .syllabus-hero .syllabus-graphic { width:min(100%,20rem); justify-self:center; }
+}
