@@ -236,3 +236,33 @@ tbody tr:nth-child(even) { background: var(--pale); }
 /* Weekday calendar table */
 .calendar-table { min-width: 65rem; table-layout: fixed; }
 .calendar-table th:first-child { width: 8rem; }
+
+
+/* Page header illustrations and evaluation quotations */
+.lesson-page-hero, .materials-hero, .evaluation-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 17rem);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+.lesson-page-hero .page-intro, .materials-hero .page-intro, .evaluation-intro .page-intro {
+  max-width: none;
+  margin-bottom: 1.5rem;
+}
+.lesson-page-graphic, .materials-graphic { margin: 0; padding: 0.5rem; border: 1px solid var(--line); background: var(--pale); }
+.lesson-page-graphic img, .materials-graphic img { display: block; width: 100%; height: auto; }
+.evaluation-intro { grid-template-columns: minmax(0, 1fr); }
+.evaluation-intro .page-intro { max-width: 68ch; }
+.evaluation-intro .action-row { margin-top: 1rem; }
+.evaluation-section { scroll-margin-top: 1rem; }
+.evaluation-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.evaluation-card { border: 1px solid var(--line); background: var(--pale); padding: 1rem 1.15rem; min-width: 0; }
+.evaluation-card h3 { margin: 0 0 0.55rem; }
+.evaluation-card blockquote { margin: 0; padding-left: 1rem; border-left: 3px solid var(--navy); color: var(--text); }
+.evaluation-context { margin-bottom: 0.75rem; color: var(--muted); font-size: 0.94rem; }
+.evaluation-card blockquote br { display: block; content: ""; margin-top: 0.7rem; }
+@media (max-width: 720px) {
+  .lesson-page-hero, .materials-hero { grid-template-columns: 1fr; gap: 0.5rem; }
+  .lesson-page-graphic, .materials-graphic { width: min(100%, 17rem); justify-self: center; }
+  .evaluation-grid { grid-template-columns: 1fr; }
+}
