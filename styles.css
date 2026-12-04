@@ -392,3 +392,12 @@ tbody tr:nth-child(even) { background: var(--pale); }
 @media (max-width:720px) {
  .philosophy-detail-page .philosophy-layout { grid-template-columns:1fr; gap:1.5rem; }
 }
+
+/* Stack philosophy breakout graphics between the title and the blurb. */
+.philosophy-detail-page .skill-page-hero { display:block; margin-bottom:1.8rem; }
+.philosophy-detail-page .skill-page-hero .page-intro { max-width:none; margin-bottom:0; }
+.philosophy-detail-page .skill-page-hero h1 { margin-bottom:.45rem; }
+.philosophy-detail-page .skill-page-graphic { display:block; width:min(100%,22rem); margin:.5rem 0 1rem; }
+@media (max-width:720px) {
+ .philosophy-detail-page .skill-page-graphic { width:min(100%,22rem); }
+}
