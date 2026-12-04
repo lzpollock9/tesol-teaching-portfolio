@@ -480,3 +480,8 @@ tbody tr:nth-child(even) { background: var(--pale); }
  .bottom-nav-menu { right:0; min-width:12rem; }
 }
 @media print { .bottom-navigation { display:none !important; } }
+
+/* Let the contact form use the full width of its column. */
+.contact-layout > .contact-copy { min-width:0; }
+.contact-copy .contact-message { width:100%; }
+.contact-message form { width:100%; max-width:none; }
