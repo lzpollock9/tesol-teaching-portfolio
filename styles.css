@@ -297,3 +297,45 @@ tbody tr:nth-child(even) { background: var(--pale); }
 @media (max-width: 720px) {
   .video-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Dark navy navigation with high-contrast labels */
+.site-header { background: var(--navy); border-bottom-color: var(--navy-deep); }
+.site-header .brand { color: #fff; }
+.site-header .brand-role { color: #dbe7f5; }
+.site-header .primary-nav > a, .site-header .nav-dropdown > summary { color: #fff; }
+.site-header .primary-nav > a[aria-current="page"] { background: #25466b; color: #fff; }
+.site-header .primary-nav > a:hover, .site-header .nav-dropdown > summary:hover, .site-header .nav-dropdown.is-current > summary { background: #25466b; color: #fff; }
+.site-header .nav-toggle { color: #fff; background: transparent; border-color: #dbe7f5; }
+.site-header .nav-dropdown-menu { background: #fff; }
+.site-header .nav-dropdown-menu a { color: var(--navy); }
+.site-header .nav-dropdown-menu a[aria-current="page"] { background: var(--pale); color: var(--navy); }
+@media (max-width: 640px) {
+  .site-header .primary-nav > a { border-top-color: rgb(255 255 255 / 22%); }
+}
+
+/* Breakout teaching philosophy illustrations */
+.skill-page-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(10rem, 15rem); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+.skill-page-hero .page-intro { max-width: none; margin-bottom: 1.5rem; }
+.skill-page-graphic { margin: 0; padding: 0.5rem; border: 1px solid var(--line); background: var(--pale); }
+.skill-page-graphic img { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) {
+  .skill-page-hero { grid-template-columns: 1fr; gap: 0.5rem; }
+  .skill-page-graphic { width: min(100%, 15rem); justify-self: center; }
+}
+
+/* Message form on the Contact page */
+.contact-message { margin-top: 1.8rem; padding: 1.2rem; border: 1px solid var(--line); background: var(--pale); }
+.contact-message h2 { margin-top: 0; }
+.contact-message form { display: grid; gap: 0.5rem; max-width: 38rem; }
+.contact-message label { color: var(--navy); font-weight: 700; }
+.contact-message input, .contact-message textarea { width: 100%; padding: 0.65rem 0.75rem; border: 1px solid #8392a4; border-radius: 0.2rem; background: #fff; color: var(--text); font: inherit; }
+.contact-message input:focus, .contact-message textarea:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
+.contact-message textarea { resize: vertical; }
+.contact-message button { justify-self: start; margin-top: 0.35rem; }
+
+/* Locally hosted student thank-you clip */
+.local-video-frame { width: min(100%, 52rem); border: 1px solid var(--line); background: #091a2d; }
+.local-video-frame video { display: block; width: 100%; height: auto; }
+.apa-list { padding-left: 1.5rem; }
+.apa-list li { padding-left: 1.35rem; text-indent: -1.35rem; margin: 0.7rem 0; }

@@ -24,3 +24,18 @@ if (button && menu) {
     }
   });
 }
+
+const contactForm = document.querySelector("#contact-message-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const fields = new FormData(contactForm);
+    const name = String(fields.get("name") || "").trim();
+    const email = String(fields.get("email") || "").trim();
+    const subject = String(fields.get("subject") || "").trim();
+    const message = String(fields.get("message") || "").trim();
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    const mailto = `mailto:laraezanotti@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+  });
+}

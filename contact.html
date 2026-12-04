@@ -56,6 +56,21 @@
           </dl>
           <p class="fine-print">This portfolio is designed for public sharing. Please review its contact details and teaching artifacts before publishing it on the web.</p>
         </section>
+        <section class="contact-message" aria-labelledby="contact-message-title">
+          <h2 id="contact-message-title">Send me a message</h2>
+          <form id="contact-message-form">
+            <label for="message-name">Your name</label>
+            <input id="message-name" name="name" autocomplete="name" required>
+            <label for="message-email">Your email</label>
+            <input id="message-email" name="email" type="email" autocomplete="email" required>
+            <label for="message-subject">Subject</label>
+            <input id="message-subject" name="subject" required>
+            <label for="message-body">Message</label>
+            <textarea id="message-body" name="message" rows="5" required></textarea>
+            <button class="button-link" type="submit">Open email to send</button>
+          </form>
+          <p class="fine-print">Your email app will open with your message ready to send.</p>
+        </section>
       </div>
       <figure class="contact-photo"><img src="assets/images/lara-zanotti-headshot.webp" alt="Professional headshot of Lara Zanotti."></figure>
     </div>
