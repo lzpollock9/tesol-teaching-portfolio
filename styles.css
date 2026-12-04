@@ -383,3 +383,12 @@ tbody tr:nth-child(even) { background: var(--pale); }
  .syllabus-hero { grid-template-columns:1fr; gap:.5rem; }
  .syllabus-hero .syllabus-graphic { width:min(100%,20rem); justify-self:center; }
 }
+
+/* Keep each teaching philosophy breakout aligned with the main philosophy layout. */
+.philosophy-detail-page .philosophy-layout { grid-template-columns:minmax(9rem,0.23fr) minmax(0,1fr); gap:clamp(1.5rem,4vw,3rem); align-items:start; }
+.philosophy-detail-page .philosophy-detail-content { min-width:0; }
+.philosophy-detail-page .skill-page-hero { margin-bottom:1.8rem; }
+.philosophy-detail-page .philosophy-detail-copy { max-width:none; }
+@media (max-width:720px) {
+ .philosophy-detail-page .philosophy-layout { grid-template-columns:1fr; gap:1.5rem; }
+}
