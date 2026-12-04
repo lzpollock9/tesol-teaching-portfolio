@@ -37,7 +37,7 @@ button { font: inherit; }
   padding: 0.65rem 0.9rem; border-radius: 0.2rem;
 }
 .skip-link:focus { transform: translateY(0); color: white; }
-.site-header { background: var(--paper); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 1000; background: var(--paper); border-bottom: 1px solid var(--line); }
 .header-inner {
   max-width: var(--measure); margin: 0 auto; padding: 1rem 1.5rem;
   display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
