@@ -232,3 +232,7 @@ tbody tr:nth-child(even) { background: var(--pale); }
 @media (max-width: 480px) {
   .about-gallery-grid { grid-template-columns: 1fr; }
 }
+
+/* Weekday calendar table */
+.calendar-table { min-width: 65rem; table-layout: fixed; }
+.calendar-table th:first-child { width: 8rem; }
