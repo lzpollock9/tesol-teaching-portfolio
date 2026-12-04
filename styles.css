@@ -339,3 +339,38 @@ tbody tr:nth-child(even) { background: var(--pale); }
 .local-video-frame video { display: block; width: 100%; height: auto; }
 .apa-list { padding-left: 1.5rem; }
 .apa-list li { padding-left: 1.35rem; text-indent: -1.35rem; margin: 0.7rem 0; }
+
+/* Wider portfolio links, lesson slide previews, and page illustrations */
+.portfolio-link-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.portfolio-link-card { display:flex; flex-direction:column; align-items:flex-start; padding:1.1rem; border:1px solid var(--line); background:var(--pale); min-width:0; }
+.portfolio-link-card h3 { margin:0 0 .45rem; color:var(--navy); }
+.portfolio-link-card p { margin:0 0 1rem; flex:1; }
+.portfolio-link-card .button-link { margin-top:auto; }
+.philosophy-detail-page { width:min(calc(100% - 3rem), 78rem); max-width:none; }
+.philosophy-detail-page .philosophy-detail-copy { max-width:none; }
+.skill-page-hero { grid-template-columns:minmax(0,1fr) minmax(12rem,18rem); gap:1rem; }
+.skill-page-hero .page-intro { margin-bottom:.5rem; }
+.skill-page-graphic { width:100%; }
+.lesson-page-hero { grid-template-columns:minmax(0,1fr) minmax(15rem,21rem); gap:1rem; }
+.lesson-page-graphic { width:100%; }
+.lesson-list > li { grid-template-columns:minmax(0,1fr) minmax(14rem,20rem); gap:1.25rem; }
+.lesson-graphic { width:100%; }
+.lesson-graphic img { width:100%; height:auto; display:block; }
+.lesson-slide-embed { display:block; width:100%; height:min(72vh, 42rem); min-height:30rem; margin-top:.75rem; border:1px solid var(--line); background:#fff; }
+.slide-preview { margin-top:.5rem; }
+.evaluation-intro { grid-template-columns:minmax(0,1fr) minmax(12rem,17rem); gap:1rem; }
+.evaluation-intro .page-intro { max-width:none; margin-bottom:.5rem; }
+.evaluation-graphic { margin:0; padding:.5rem; border:1px solid var(--line); background:var(--pale); }
+.evaluation-graphic img { display:block; width:100%; height:auto; }
+@media (max-width:900px) {
+ .portfolio-link-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:720px) {
+ .portfolio-link-grid { grid-template-columns:1fr; }
+ .skill-page-hero,.lesson-page-hero,.evaluation-intro { grid-template-columns:1fr; gap:.5rem; }
+ .skill-page-graphic,.lesson-page-graphic,.evaluation-graphic { width:min(100%,20rem); justify-self:center; }
+ .lesson-list > li { grid-template-columns:1fr; }
+ .lesson-graphic { width:min(100%,20rem); justify-self:center; }
+ .lesson-slide-embed { height:65vh; min-height:24rem; }
+ .philosophy-detail-page { width:min(calc(100% - 2rem),78rem); }
+}
