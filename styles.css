@@ -401,3 +401,23 @@ tbody tr:nth-child(even) { background: var(--pale); }
 @media (max-width:720px) {
  .philosophy-detail-page .skill-page-graphic { width:min(100%,22rem); }
 }
+
+/* Keep each breakout illustration immediately beside its title. */
+.philosophy-detail-page .skill-page-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(11rem,15rem);
+  grid-template-areas:"heading graphic" "blurb blurb" "back back";
+  gap:0 .65rem;
+  align-items:center;
+  margin-bottom:1.8rem;
+}
+.philosophy-detail-page .skill-page-hero .page-intro { grid-area:heading; max-width:none; margin:0; }
+.philosophy-detail-page .skill-page-hero .skill-page-graphic {
+  grid-area:graphic; display:block; width:100%; margin:0; padding:.25rem;
+}
+.philosophy-detail-page .philosophy-detail-lede { grid-area:blurb; margin:.75rem 0 0; }
+.philosophy-detail-page .philosophy-back-link { grid-area:back; margin:.45rem 0 0; }
+@media (max-width:720px) {
+  .philosophy-detail-page .skill-page-hero { grid-template-columns:minmax(0,1fr) minmax(8rem,11rem); gap:0 .35rem; }
+  .philosophy-detail-page .skill-page-hero .skill-page-graphic { width:100%; }
+}
