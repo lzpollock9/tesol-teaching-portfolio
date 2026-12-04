@@ -1,4 +1,4 @@
-# Lara Zanotti TESOL Teaching Portfolio
+# Lara Zanotti-Pollock TESOL Teaching Portfolio
 
 This folder contains a responsive, multi-page static portfolio for local preview or static hosting. It uses HTML, CSS, and a small JavaScript file; there is no build step, server, database, login, or third-party runtime dependency.
 
