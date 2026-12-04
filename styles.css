@@ -219,3 +219,16 @@ tbody tr:nth-child(even) { background: var(--pale); }
   }
   .nav-dropdown-menu a { white-space: normal; }
 }
+
+/* About page personal photo gallery */
+.about-gallery { margin-top: 3.5rem; }
+.about-gallery h2 { margin-bottom: 1rem; }
+.about-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.about-gallery-grid figure { margin: 0; padding: 0.5rem; border: 1px solid var(--line); background: var(--pale); }
+.about-gallery-grid img { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) {
+  .about-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .about-gallery-grid { grid-template-columns: 1fr; }
+}
