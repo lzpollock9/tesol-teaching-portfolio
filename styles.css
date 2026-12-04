@@ -112,6 +112,8 @@ tbody tr:nth-child(even) { background: var(--pale); }
 .philosophy-side-nav { position: sticky; top: 1rem; display: grid; gap: 0.65rem; }
 .philosophy-side-nav .button-link { width: 100%; justify-content: flex-start; }
 .philosophy-prose { max-width: 70ch; }
+.philosophy-photo { max-width: 48rem; margin: 0 0 2rem; border: 0.75rem solid var(--pale); }
+.philosophy-photo img { display: block; width: 100%; height: auto; }
 .philosophy-prose h2 { scroll-margin-top: 1rem; }
 @media (max-width: 720px) {
   .philosophy-layout { grid-template-columns: 1fr; gap: 1.5rem; }
